@@ -6,7 +6,7 @@ Code for the paper:
 
 > S. J. Joham, M. Kozinski, A. Hadzic, F. Thaler, M. Urschler.
 > *PRISM: Proxy Replay with Invariant Sparse Masking for Domain-Incremental
-> Continual Segmentation.* Medical Image Analysis.
+> Continual Segmentation.* Medical Image Analysis 116, 104404 (2027).
 > [doi:10.1016/j.media.2026.104404](https://doi.org/10.1016/j.media.2026.104404)
 
 A U-Net (nnU-Net, 2D) is trained on a sequence of domains (sites, scanners,
@@ -272,14 +272,16 @@ paper are not included and have their own terms.
 ## Citation
 
 ```bibtex
-@article{joham2026prism,
+@article{joham2027prism,
   title   = {{PRISM}: Proxy Replay with Invariant Sparse Masking for
              Domain-Incremental Continual Segmentation},
   author  = {Joham, Simon Johannes and Kozinski, Mateusz and Hadzic, Arnela and
              Thaler, Franz and Urschler, Martin},
   journal = {Medical Image Analysis},
-  doi     = {10.1016/j.media.2026.104404},
-  note    = {In press}
+  volume  = {116},
+  pages   = {104404},
+  year    = {2027},
+  doi     = {10.1016/j.media.2026.104404}
 }
 
 @inproceedings{joham2025focus,

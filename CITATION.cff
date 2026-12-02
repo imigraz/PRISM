@@ -29,8 +29,6 @@ keywords:
 preferred-citation:
   type: article
   title: "PRISM: Proxy Replay with Invariant Sparse Masking for Domain-Incremental Continual Segmentation"
-  # In press (journal pre-proof); year, volume and pages will be added once assigned.
-  status: in-press
   doi: "10.1016/j.media.2026.104404"
   url: "https://doi.org/10.1016/j.media.2026.104404"
   authors:
@@ -50,6 +48,10 @@ preferred-citation:
       given-names: Martin
       orcid: "https://orcid.org/0000-0001-5792-3971"
   journal: "Medical Image Analysis"
+  volume: 116
+  start: 104404
+  month: 2
+  year: 2027
 references:
   - type: conference-paper
     title: "FOCUS: Feature Replay with Optimized Channel-Consistent Dropout for U-Net Skip-Connections"
